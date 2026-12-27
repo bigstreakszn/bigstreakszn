@@ -1,16 +1,13 @@
-## Hi there 👋
+# bigstreakszn — nice to meet you 👋
 
-<!--
-**bigstreakszn/bigstreakszn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data enthusiast turning messy datasets into clear, actionable stories. Based in Singapore.
 
-Here are some ideas to get you started:
+- reading docs more than books lately
+- shipping small and often
+- happier in a terminal than in an IDE
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img width="99%" src="https://github-readme-activity-graph.vercel.app/graph?username=bigstreakszn&hide_border=true&theme=minimal" alt="Contribution graph" />
+
+<img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bigstreakszn&layout=compact&langs_count=8&hide_border=true&theme=dracula" alt="Top languages" />
+
+<img src="https://img.shields.io/badge/Python-fb923c?style=for-the-badge&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/DuckDB-fb923c?style=for-the-badge&logoColor=white" alt="DuckDB" /> <img src="https://img.shields.io/badge/SQL-fb923c?style=for-the-badge&logoColor=white" alt="SQL" /> <img src="https://img.shields.io/badge/Jupyter-fb923c?style=for-the-badge&logoColor=white" alt="Jupyter" /> <img src="https://img.shields.io/badge/Pandas-fb923c?style=for-the-badge&logoColor=white" alt="Pandas" /> <img src="https://img.shields.io/badge/NumPy-fb923c?style=for-the-badge&logoColor=white" alt="NumPy" />
